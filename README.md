@@ -51,3 +51,4 @@ To verify the core memory system is working properly, you can run the test suite
 ```bash
 PYTHONPATH="$HOME/.assistant/src" "$HOME/.assistant/env/bin/python3" -m unittest "$HOME/.assistant/tests/test_memory_core.py"
 ```
+# ai-assistant
